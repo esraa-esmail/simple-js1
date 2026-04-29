@@ -1,0 +1,175 @@
+.container h1 {
+
+
+    font-family: Impact;
+    font-size: 80px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        53.6px 0px;
+    padding:
+        0px;
+    font-weight:
+        700;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(0, 0, 0);
+    text-align:
+        center;
+    text-indent:
+        0px;
+
+}
+
+.container p {
+    color:
+        #000000;
+    color:
+        RGB(0, 0, 0);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family: (stack) "Times New Roman"
+        Font being Rendered Times New Roman;
+    font-size:
+        35px;
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        35px 0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(0, 0, 0);
+    text-align:
+        center;
+    text-indent:
+        0px;
+
+
+}
+
+.container {
+
+    margin-top: 5%;
+
+
+}
+
+.mybtn {
+    width: 200px;
+    height: 80px;
+    font-size: 20px !important;
+}
+
+.mybtn:hover {
+
+    background-color: rgb(98, 155, 220) !important;
+
+    color: white !important;
+
+}
+
+#qttext {
+    color:
+        #000000;
+    color:
+        RGB(0, 0, 0);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family: (stack) "Times New Roman"
+        Font being Rendered Times New Roman;
+    font-size:
+        35px;
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        35px 0px;
+    padding:
+        0px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(0, 0, 0);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
